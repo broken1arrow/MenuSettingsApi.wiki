@@ -1,0 +1,81 @@
+## Requirement setup
+
+```yaml
+# Open_requirement:
+# View_requirement:
+# Right_click_requirement:
+# Shift_left_click_requirement:
+# Shift_right_click_requirement:
+# Click_requirement:
+# Middle_click_requirement:
+Left_click_requirement:
+  Requirement:
+    # you can set several requirements but every one
+    # need to be unique named.
+    require_name:
+      # what type you want to check (look lower down on the site for options)
+      # for example "has permission" or "has item".
+      type: type of requirement.
+      # set it to true if it optional requirement.
+      optional_requirement: true
+      # if you set it success_commands and/or deny_commands every requirement it will get executed
+      # for all requirements you have set.
+      # Don´t confuse this with the different click commands
+      # this get executed if requirement return true.
+      success_commands:
+        "[ACTION] your command or message here"
+      # This will be executed if this requirement return false.
+      deny_commands:
+        "[ACTION] your command or message here"
+    # stop on first requirement some return true.
+    stop_at_success: true
+    # number of requirement some need return true.
+    # only works if optional_requirement is set to true.
+    minimum_requirement: 1
+    # only works with click requirement and open.
+    deny_commands:
+      "[ACTION] your command or message here"
+
+```
+
+## Requirements info
+  | Type | Description |
+  |:---:  |:---: |
+|Open requirement|Requirements for open menu |
+|View requirement|Requirements for view the item |
+|Click requirement|Requirements shift,right and left click the item |
+
+## Requirements options
+When inverting requirements you need most use quotes, because ! is a special symbol in yaml.
+Like this: type: "!has item"
+
+
+### Check if player has permission
+
+if you want to check if player not have permission, set it up like this "!has permission".
+```yaml
+type: has permission
+permission: type your permission here
+``` 
+
+### Check if player has item
+
+If you want to check if player not have the item, set it up like this "!has item".
+```yaml
+type: has item
+item:
+ # the item type you can also use placeholder.
+ Icon: STONE
+ # amount player need to have.
+ Amount: 1
+ # old method to set modeldata or color (like for wool).
+ Data:
+ # new method to set modeldata.
+ Modeldata:
+ # Instead of use data for set colors, you can use this option.
+ # Is made for old minecraft versions. Only needed if you set 
+ # STAINED_GLASS in Icon instead of GREEN_STAINED_GLASS.
+ Material_color: GREEN
+ #Set rbg color for some items (like potions and fireworks).
+ Rpg: red;green,blue
+``` 
