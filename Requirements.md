@@ -69,9 +69,9 @@ item:
  # amount player need to have.
  Amount: 1
  # old method to set modeldata or color (like for wool).
- Data:
+ Data: 1
  # new method to set modeldata.
- Modeldata:
+ Modeldata: 1
  # Instead of use data for set colors, you can use this option.
  # Is made for old minecraft versions. Only needed if you set 
  # STAINED_GLASS in Icon instead of GREEN_STAINED_GLASS.
