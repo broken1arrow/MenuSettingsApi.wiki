@@ -76,6 +76,6 @@ item:
  # Is made for old minecraft versions. Only needed if you set 
  # STAINED_GLASS in Icon instead of GREEN_STAINED_GLASS.
  Material_color: GREEN
- #Set rbg color for some items (like potions and fireworks).
- Rpg: red;green,blue
+ #Set rbg color for some items (like potions and fireworks), is in this order red;green,blue.
+ Rpg: 38,192,21
 ``` 
