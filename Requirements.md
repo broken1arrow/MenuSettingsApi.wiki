@@ -151,6 +151,24 @@ Check if player has money, only works if you have vault installed.
 type: has money
 amount: 50
 ```
+### Comparators
+
+Compare two values.
+
+```yaml
+type: (==, >=, <=, !=, >, <)
+input: number
+output: number
+```
+| Comparator | Description |
+|:---:|:---:|
+|==|input: equals to output|
+|>=|input: greater than or equals to output|
+|<=|input: less than or equals to output|
+|!=|input: not equals to output|
+|>|input: not equals to output|
+|<|input: less than output|
+
 ### String contains
 Check if String contains the text in output. To invert it type: "!string contains"
 
