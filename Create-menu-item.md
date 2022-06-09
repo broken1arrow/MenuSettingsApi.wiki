@@ -7,7 +7,7 @@ Menus:
     Menu_Size: 36
     # menu title
     Menu_Title: "&1Main menu"
-    # slots you want to use to add items inside.
+    # slots you want to use to add fill items inside (used intern in the plugin).
     FillSpace: 9-35
     # max amount of item on the page (if you not fill all slots and wants more pages).
     Max_Amount_Of_Items: 13
@@ -77,7 +77,7 @@ Menus:
   Menu_Size: 36
   # menu title
   Menu_Title: "&1Main menu"
-  # slots you want to use to add items inside.
+  # slots you want to use to add items inside (used intern in the plugin).
   FillSpace: 9-35
   # max amount of item on the page (if you not fill all slots and wants more pages).
   Max_Amount_Of_Items: 13
