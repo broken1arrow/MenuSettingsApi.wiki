@@ -98,5 +98,27 @@ item:
   # Support several patterns on same item.
   Banner_pattern:
     CIRCLE_MIDDLE: RED
-
+  # Hide enchants on a item.
+  Hide_item_flags:
+    - HIDE_ENCHANTS
+  # Compeer agist material only. If player have same item
+  # but have lore, display name or modeldata. It will not 
+  # considered as same item you set here.  
+  Strict: true
+  # Check offhand for items
+  Off_hand: false
+  # Check armor slots for items
+  Armor_slots: false
+  # Check if display name contains text you have set.
+  Name_contains: true
+  # Check if display name equals text you have set.
+  Name_equals: false
+  # Check if display name equals text you have set, but not care about case.
+  Name_ignorecase: false
+  # Check if lore contains text you have set.
+  Lore_contains: true
+  # Check if lore equals text you have set.
+  Lore_equals: false
+  # Check if lore equals text you have set, but not care about case.
+  Lore_ignorecase: false
 ``` 
