@@ -3,6 +3,18 @@
 Menus:
   # Menu name, need to be unique.
   Main_Menu:
+    # menu size
+    Menu_Size: 36
+    # menu title
+    Menu_Title: "&1Main menu"
+    # slots you want to use to add items inside.
+    FillSpace: 9-35
+    # max amount of item on the page (if you not fill all slots and wants more pages).
+    Max_Amount_Of_Items: 13
+    # if it shall update buttons when menu open (my menu API have this suport).
+    Update_Buttons: true
+    # Time when shall update the buttons.
+    Global_Buttons_Delay: 5
     # menu key for all items in the menu (don´t change this name).
     Menu_Items:
       # button/item name, need to be unique.
@@ -60,7 +72,19 @@ Menus:
 
 ## Setup for one menu in every file (it will use the file name to know the menu settings).
 ```yaml
-Menus: 
+Menus:
+  # menu size
+  Menu_Size: 36
+  # menu title
+  Menu_Title: "&1Main menu"
+  # slots you want to use to add items inside.
+  FillSpace: 9-35
+  # max amount of item on the page (if you not fill all slots and wants more pages).
+  Max_Amount_Of_Items: 13
+  # if it shall update buttons when menu open (my menu API have this suport).
+  Update_Buttons: true
+  # Time when shall update the buttons.
+  Global_Buttons_Delay: 5 
   Menu_Items:
     # button/item name, need to be unique. 
     menu_button_1: 
