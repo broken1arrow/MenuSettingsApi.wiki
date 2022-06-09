@@ -153,7 +153,7 @@ amount: 50
 ```
 ### Comparators
 
-Compare two values.
+Compare two values. Support placeholders.
 
 ```yaml
 type: (==, >=, <=, !=, >, <)
