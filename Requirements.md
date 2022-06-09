@@ -101,7 +101,7 @@ item:
   # Hide enchants on a item.
   Hide_item_flags:
     - HIDE_ENCHANTS
-  # Compeer agist material only. If player have same item
+  # Compare agist material only. If player have same item
   # but have lore, display name or modeldata. It will not 
   # considered as same item you set here.  
   Strict: true
@@ -122,3 +122,67 @@ item:
   # Check if lore equals text you have set, but not care about case.
   Lore_ignorecase: false
 ``` 
+
+### Check if player has experiences
+If you want to check if player not have enough experiences, set it up like this "!has item".
+
+```yaml
+type: has experience
+# numbers of levels or experience player needed.
+amount: 5
+# set it to true if you want to check levels instead of experiences.
+level: false
+```
+
+### Javascript
+Here can you use javascript as option. You can only use code some return boolean.
+
+```yaml
+type: javascript
+expression: '%vault_eco_balance% >= 100'
+```
+
+### String contains
+Check if String contains the text in output. To invert it type: "!string contains"
+
+```yaml
+type: string contains
+input: "some text"
+output: "text you compare against"
+```
+Example like this:
+```yaml
+type: string contains
+input: %player_name%
+output: "broken"
+```
+
+### String equals ignorecase
+Check if String equals the text in output, but ignore case. To invert it type: "!string equals ignorecase"
+
+```yaml
+type: string equals ignorecase
+input: "some text"
+output: "text you compare against"
+```
+Example like this:
+```yaml
+type: string equals ignorecase
+input: %player_name%
+output: "Broken_ArroW"
+```
+
+### String equals
+Check if String equals the text in output. To invert it type: "!string equals"
+
+```yaml
+type: string equals
+input: "some text"
+output: "text you compare against"
+```
+Example like this:
+```yaml
+type: string equals
+input: %player_name%
+output: "broken_arrow"
+```
