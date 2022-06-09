@@ -142,6 +142,13 @@ type: javascript
 expression: '%vault_eco_balance% >= 100'
 ```
 
+### Check if player has money
+Check if player has money, only works if you have vault installed. 
+
+```yaml
+type: has money
+amount: 50
+```
 ### String contains
 Check if String contains the text in output. To invert it type: "!string contains"
 
