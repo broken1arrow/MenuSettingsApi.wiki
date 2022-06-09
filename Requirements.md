@@ -166,7 +166,7 @@ output: number
 |>=|input: greater than or equals to output|
 |<=|input: less than or equals to output|
 |!=|input: not equals to output|
-|>|input: not equals to output|
+|>|input: input: greater than output|
 |<|input: less than output|
 
 ### String contains
