@@ -135,11 +135,13 @@ level: false
 ```
 
 ### Javascript
-Here can you use javascript as option. You can only use code some return boolean.
+You can use javascript also. You can only use code some return boolean.
+For this to work you need ether set `libraries: [org.openjdk.nashorn:nashorn-core:15.4]`
+in plugin.yml or download the javascript plugin here https://github.com/broken1arrow/NashornPlusAPI/releases 
 
 ```yaml
 type: javascript
-expression: '%vault_eco_balance% >= 100'
+expression: '%vault_eco_balance% >= 400'
 ```
 
 ### Check if player has money
