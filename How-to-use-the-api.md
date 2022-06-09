@@ -35,7 +35,7 @@ private MenuCache menuYaml;
   ```
   
   ## How you use it with my menu api
-  Link to mu api https://github.com/broken1arrow/MenuLibrary but should also work with your own menu.
+  Link to my api https://github.com/broken1arrow/MenuLibrary but should also work with your own menu.
   you create new instance of GetMenuButtonsData() class and get data from there.
   
   ```java
