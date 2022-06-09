@@ -1,6 +1,6 @@
 ## example how you can create menu from the yml file.
 
-```
+```yaml
 Menus:
   ######################################################
   # MainMenu.
@@ -19,9 +19,8 @@ Menus:
           type: has permission
           input: "test"
         Money:
-          type: <
-          output: 5
-          input: 0
+          type: has money
+          amount: 50
     # menu key for all items in the menu (don´t change this name).
     Menu_Items:
       # one menu item.
