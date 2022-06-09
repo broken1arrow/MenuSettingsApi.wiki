@@ -5,7 +5,7 @@ Use latest version of this plugin https://github.com/broken1arrow/NashornPlusAPI
 
 ### How you register and use it.
 You register it and provide your main menu instance.
-```
+```java
 	public class YourMainClass extends JavaPlugin {
   
 private MenuCache menuYaml;
@@ -38,18 +38,20 @@ private MenuCache menuYaml;
   Link to mu api https://github.com/broken1arrow/MenuLibrary but should also work with your own menu.
   you create new instance of GetMenuButtonsData() class and get data from there.
   
-  ```
-  
-  public class testCache extends MenuHolder {
+  ```java
+  public class testMenu extends MenuHolder {
 	MenuSettings menuData;
 	GetMenuButtonsData menuDatahelp;
 	
-	public testCache(Player player, String menuname) {
-		menuDatahelp = new GetMenuButtonsData(menuname, player);
+	public testMenu(GetMenuButtonsData menuDatahelp) {
+		this.menuDatahelp = menuDatahelp;
 		menuData = menuDatahelp.getMenucache();
 		setMenuSize(menuData.getMenuSize());
 		setTitle(menuData.getMenuTitle());
-		
+		if (menuData.getSound() != null)
+			setMenuOpenSound(Sound.valueOf(menuData.getSound()));
+		setUpdateButtons(menuData.isUpdateButtons());
+		setUpdateTime(menuData.getGlobalDelay());
 	}
 
 	@Override
@@ -58,20 +60,20 @@ private MenuCache menuYaml;
 	}
 
 	public MenuButton getMenubutton(int slot) {
-		ItemSettings buttonData = menuDatahelp.getButton(slot);
+		ButtonSettings buttonData = menuDatahelp.getButton(slot);
 		if (buttonData == null) return null;
 		return new MenuButton() {
 			@Override
 			public void onClickInsideMenu(Player player, Inventory inventory, ClickType clickType, ItemStack itemStack, Object o) {
-      
-//checkClickRequirements return boolen, so if player not have the Requirements you set in the file it will return false.
-				menuDatahelp.checkClickRequirements(buttonData, clickType);
-			
+
+				if (menuDatahelp.checkClickRequirements(buttonData, clickType))
+					if (buttonData.isRefreshAllButtons())
+						updateButtons();
 			}
 
-                  @Override
+			@Override
 			public long updateTime() {
-				return menuDatahelp.getRefreshButton();
+				return buttonData.getRefreshButtonTime();
 			}
 
 			@Override
@@ -81,7 +83,7 @@ private MenuCache menuYaml;
 
 			@Override
 			public ItemStack getItem() {
-				return CreateItemStack.of(buttonData.getIcon(), buttonData.getDisplayname(), buttonData.getLore()).makeItemStack();
+				return buttonData.getItemStack(getViewer());
 			}
 		};
 	}
