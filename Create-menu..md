@@ -52,6 +52,22 @@ Menus:
         Menu_to_open: "menu"
         #Set rbg color for some items (like potions and fireworks), is in this order red;green,blue.
         Rpg: 38,192,21
+        # Use this if you want set more complex data on fireworks (more an colors).
+        FireWork_effect:
+          #List of colors you want to set on item, use this format #,#,#. Is in this order red;green,blue.
+          Colors:
+            - "38,10,21"
+            - "150,58,0"
+          #List of fade colors on this item. 
+          Fade_colors:
+            - "38,10,21"
+            - "150,58,0"
+          # type of effect like BALL or CREEPER.
+          Type: ball
+          # if the item shall have flicker or not.
+          Flicker: false
+          # if the item shall have trail or not.
+          Trail: true
         # when you use portions.
         Potion_effects:
         #Effect on the potion.
@@ -132,6 +148,22 @@ Menus:
       Menu_to_open: "menu"
       #Set rbg color for some items (like potions and fireworks), is in this order red;green,blue.
       Rpg: 38,192,21
+      # Use this if you want set more complex data on fireworks (more an colors).
+      FireWork_effect:
+        #List of colors you want to set on item, use this format #,#,#. Is in this order red;green,blue.
+        Colors:
+          - "38,10,21"
+          - "150,58,0"
+        #List of fade colors on this item. 
+        Fade_colors:
+          - "38,10,21"
+          - "150,58,0"
+        # type of effect like BALL or CREEPER.
+        Type: ball
+        # if the item shall have flicker or not.
+        Flicker: false
+        # if the item shall have trail or not.
+        Trail: true
       # when you use portions.
       Potion_effects:
         # Effect on the potion.
