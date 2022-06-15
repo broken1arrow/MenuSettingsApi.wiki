@@ -21,6 +21,12 @@ Menus:
       menu_button_1: 
         # the item type you can also use placeholders.
         Icon: STONE
+        # If you want item from players main_hand or off-hand shall be displayed on this slot 
+        # instead of the normal icon.
+        Item_from_hand: main_hand
+        # If you want a armorpiece shall show in this slot.
+        # You can use armor_helmet,armor_chestplate,armor_leggings,armor_boots.
+        Item_from_armor_slot: armor_helmet
         # Set priority a item shall have (it used if several items share same slot)
         Priority: 0
         # if shall update buttons when menu open(my menu API have this suport).
@@ -39,6 +45,11 @@ Menus:
         Material_color: GREEN
         # If the item shall have glow effect (not work on all items (Minecraft limit)).
         Glow: true
+        # if you want to open new menu with this button instead of use a command.
+        # You need to type exactly right name, so big and small letters and symbols
+        # Need to match the menu you try to open (if you use option have 1 menu for 
+        # every file use the name on the file before .yml). 
+        Menu_to_open: "menu"
         #Set rbg color for some items (like potions and fireworks), is in this order red;green,blue.
         Rpg: 38,192,21
         # when you use portions.
@@ -90,6 +101,12 @@ Menus:
     menu_button_1: 
       # the item type you can also use placeholders.
       Icon: STONE
+      # If you want item from players main_hand or off-hand shall be displayed on this slot 
+      # instead of the normal icon.
+      Item_from_hand: main_hand
+      # If you want a armorpiece shall show in this slot.
+      # You can use armor_helmet,armor_chestplate,armor_leggings,armor_boots.
+      Item_from_armor_slot: armor_helmet
       # Set priority a item shall have (it used if several items share same slot)
       Priority: 0
       # if shall update buttons when menu open(my menu API have this suport).
@@ -108,6 +125,11 @@ Menus:
       Material_color: GREEN
       # If the item shall have glow effect (not work on all items (Minecraft limit)).
       Glow: true
+      # if you want to open new menu with this button instead of use a command.
+      # You need to type exactly right name, so big and small letters and symbols
+      # Need to match the menu you try to open (if you use option have 1 menu for 
+      # every file use the name on the file before .yml). 
+      Menu_to_open: "menu"
       #Set rbg color for some items (like potions and fireworks), is in this order red;green,blue.
       Rpg: 38,192,21
       # when you use portions.
