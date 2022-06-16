@@ -1,3 +1,11 @@
+## Useful links 
+* [Vault](https://www.spigotmc.org/resources/vault.34315/)
+* [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)
+* [Enchantments](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/enchantments/Enchantment.html)
+* [Dye color](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/DyeColor.html)
+* [Banner pattern](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/banner/PatternType.html)
+* [Sound](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html)
+
 ## Actions
 It will also translate placeholders, from placeholderAPI (like player) and colors will be translated (for text messages).
 
@@ -16,6 +24,8 @@ It will also translate placeholders, from placeholderAPI (like player) and color
 |`[givemoney] amount`| give money to player (only work with vault installed )|
 |`[takepermission] perm`| take permission from player (only work with vault installed )|
 |`[givepermission] perm`| give permission to player (only work with vault installed )|
+|`[takeexp] amount`| take exp from player, use L in the end for level |
+|`[giveexp] amount`| give exp to player, use L in the end for level |
 |`[placeholder] %placeholder%` | translate a placeholder (will not give any message in console or chat)|
 |`[close]`| will close open menu|
 
