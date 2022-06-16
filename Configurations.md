@@ -29,10 +29,13 @@ It will also translate placeholders, from placeholderAPI (like player) and color
 |`[placeholder] %placeholder%` | translate a placeholder (will not give any message in console or chat)|
 |`[close]`| will close open menu|
 
+# Delay and chance on commands.
+executed 
 
-
-
-
+| Type | Description |
+|:---:|:---:|
+| <delay=time>| Executes the task after the specified delay in ticks (20 ticks is 1 second).|
+|<chance=precent>| Sets a chance to execute the action. From 0.1 too 100 in precent (if you set it to 0 it will never get executed)|
 
 
 
