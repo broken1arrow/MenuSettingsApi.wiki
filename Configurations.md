@@ -29,7 +29,7 @@ It will also translate placeholders, from placeholderAPI (like player) and color
 |`[placeholder] %placeholder%` | translate a placeholder (will not give any message in console or chat)|
 |`[close]`| will close open menu|
 
-# Delay and chance on commands.
+## Delay and chance on commands.
 executed 
 
 | Type | Description |
