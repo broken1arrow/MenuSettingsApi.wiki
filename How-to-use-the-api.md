@@ -42,7 +42,7 @@ private MenuCache menuYaml;
   public class testMenu extends MenuHolder {
 	MenuSettings menuData;
 	GetMenuButtonsData menuDatahelp;
-	
+
 	public testMenu(GetMenuButtonsData menuDatahelp) {
 		this.menuDatahelp = menuDatahelp;
 		menuData = menuDatahelp.getMenucache();
@@ -62,6 +62,30 @@ private MenuCache menuYaml;
 	public MenuButton getMenubutton(int slot) {
 		ButtonSettings buttonData = menuDatahelp.getButton(slot);
 		if (buttonData == null) return null;
+
+		if (buttonData.getButtonName().equals("custom_button")) {
+			return new MenuButton() {
+				@Override
+				public void onClickInsideMenu(Player player, Inventory inventory, ClickType clickType, ItemStack itemStack, Object o) {
+					player.teleport(player.getLocation().clone().add(1, 0, 0));
+				}
+
+				@Override
+				public long updateTime() {
+					return buttonData.getRefreshButtonTime();
+				}
+
+				@Override
+				public boolean updateButton() {
+					return buttonData.isUpdateButton();
+				}
+
+				@Override
+				public ItemStack getItem() {
+					return buttonData.getItemStack(getViewer());
+				}
+			};
+		}
 		return new MenuButton() {
 			@Override
 			public void onClickInsideMenu(Player player, Inventory inventory, ClickType clickType, ItemStack itemStack, Object o) {
