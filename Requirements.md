@@ -94,6 +94,21 @@ item:
     # If it shall bypass level restriction (like for example silk touch only have level 1,
     # but you can override that to any level you want).
     level_restriction: true
+  FireWork_effect:
+    #List of colors you want to set on item, use this format #,#,#. Is in this order red;green,blue.
+    Colors:
+      - "38,10,21"
+      - "150,58,0"
+    #List of fade colors on this item. 
+    Fade_colors:
+      - "38,10,21"
+      - "150,58,0"
+    # type of effect like BALL or CREEPER.
+    Type: ball
+    # if the item shall have flicker or not.
+    Flicker: false
+    # if the item shall have trail or not.
+    Trail: true
   # For banners, to set patterns on the banner. 
   # Support several patterns on same item.
   Banner_pattern:
