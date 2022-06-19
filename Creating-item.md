@@ -38,15 +38,18 @@ Menu_Items:
 ```
 ## Set material on item.
 
+| Type | Description |
+|:---:  |:---: |
+|uuid=   |players universally unique identifier insisted of player name. |
+| base64=  |is string like this eyJ0ZXh0dXJlcyI6eyJT |
+| url=  |look like something like this https://textures.minecraft.net/texture/99152905c6e29eaa93965b5d065b1e0ef5275a8c69c706fed6e1e54ea29e9df|
+| Player_Skull | use the player name to get the head of player, use this placeholder %player_name% for example|
+
 ```yaml 
 # the item type you can also use placeholders like %player_item_in_hand%.
 # also options to use heads. Also can you return
 # Item player has in hand or in armorslots.
 # you can also use this in the beginning. to get different heads.
-# uuid= - players universally unique identifier insisted of player name.
-# base64= - is string like this eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTkxNTI5MDVjNmUyOWVhYTkzOTY1YjVkMDY1YjFlMGVmNTI3NWE4YzY5YzcwNmZlZDZlMWU1NGVhMjllOWRmIn19fQ==
-# url= - look like something like this https://textures.minecraft.net/texture/99152905c6e29eaa93965b5d065b1e0ef5275a8c69c706fed6e1e54ea29e9df
-# Player_Skull - use the player name to get the head of player, use this placeholder %player_name% for example.
 # As example how you use it: 
 # Icon: Player_Skull=%player_name%
 Icon: STONE
