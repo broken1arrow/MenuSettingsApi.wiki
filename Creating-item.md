@@ -1,6 +1,6 @@
-## Set up item in menu.
+## Creating item
 
-If you set up 1 file with all menus (works also if you only have one menu in every file)
+This setup if you use 1 file for all menus (same work also if you set up 1 menu for every file). 
 ```yaml
 Menus:
   ######################################################
@@ -13,55 +13,59 @@ Menus:
         Glow: true
         Slot: 11
         Icon: SUNFLOWER
-        Display_name: "&6Example item"
-        Lore:
-          - ""
-          - "&4Example lore"
 ```
-
-If you only have one menu in  the file or when you have 1 menu in every file.
+Or use this setup if you only have 1 menu (for example if you have 1 menu for every file).
 ```yaml
 Menus:
  # menu key for all items in the menu (don´t change this name).
  Menu_Items:
- # one menu item.
+   # one menu item.
    Menu_Icon:
-     Glow: true
-     Slot: 11
-     Icon: SUNFLOWER
-     Display_name: "&6Example item"
-     Lore:
-       - ""
-       - "&4Example lore"
+   Glow: true
+   Slot: 11
+   Icon: SUNFLOWER
 ```
-If you only have one menu in  the file or when you have 1 menu in every file.
+You also have this option.
 ```yaml
 Menus:
 # menu key for all items in the menu (don´t change this name).
 Menu_Items:
- # one menu item as example.
-   Menu_Icon:
-     Glow: true
-     Slot: 11
-     Icon: SUNFLOWER
-     Display_name: "&6Example item"
-     Lore:
-       - ""
-       - "&4Example lore"
+  # one menu item.
+  Menu_Icon:
+  Glow: true
+  Slot: 11
+  Icon: SUNFLOWER
 ```
-## material on the item.
+## Set material on item.
 
-```yaml
-Menus:
-# menu key for all items in the menu (don´t change this name).
-Menu_Items:
- # one menu item as example.
-   Menu_Icon:
-     Glow: true
-     Slot: 11
-     Icon: SUNFLOWER
-     Display_name: "&6Example item"
-     Lore:
-       - ""
-       - "&4Example lore"
+```yaml 
+# the item type you can also use placeholders like %player_item_in_hand%.
+# also options to use heads. Also can you return
+# Item player has in hand or in armorslots.
+# you can also use this in the beginning. to get different heads.
+# uuid= - players universally unique identifier insisted of player name.
+# base64= - is string like this eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTkxNTI5MDVjNmUyOWVhYTkzOTY1YjVkMDY1YjFlMGVmNTI3NWE4YzY5YzcwNmZlZDZlMWU1NGVhMjllOWRmIn19fQ==
+# url= - look like something like this https://textures.minecraft.net/texture/99152905c6e29eaa93965b5d065b1e0ef5275a8c69c706fed6e1e54ea29e9df
+# Player_Skull - use the player name to get the head of player, use this placeholder %player_name% for example.
+# As example how you use it: 
+# Icon: Player_Skull=%player_name%
+Icon: STONE
+# You have this options too and don´t need add a Icon at all.  
+# If you want item from players main_hand or off-hand shall be displayed on this slot 
+# instead of the normal icon.
+Item_from_hand: main_hand
+# If you want a armorpiece shall show in this slot.
+# You can use armor_helmet,armor_chestplate,armor_leggings,armor_boots.
+Item_from_armor_slot: armor_helmet 
 ```
+## amount
+
+```yaml 
+amount: 1 
+
+```
+
+
+
+
+
