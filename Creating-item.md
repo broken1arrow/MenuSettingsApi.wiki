@@ -60,14 +60,27 @@ Item_from_hand: main_hand
 # You can use armor_helmet,armor_chestplate,armor_leggings,armor_boots.
 Item_from_armor_slot: armor_helmet 
 ```
-## amount
+## Amount
+Set amount of items in the menu.
 
 ```yaml 
 amount: 1 
+```
+## Dynamic amount
+Set amount of items in the menu from a placeholder or a number.
 
+```yaml 
+Dynamic_amount: %placeholder%
 ```
 
+## Data
+Set durability (depending on minecraft version) on the item placeholder like %player_item_in_hand_data% works or a number.
+Not recommended use on minecraft 1.13 or newer. On for example 1.12 can you set colors like lime (some has number 5) but should instead ether 
+lime_stained_glass as [icon](https://github.com/broken1arrow/MenuSettingsApi/wiki/Creating-item#creating-item) and it will do this conversion auto.
 
+```yaml 
+Data: 1
+```
 
 
 
