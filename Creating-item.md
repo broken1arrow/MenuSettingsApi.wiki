@@ -88,4 +88,34 @@ If you use old minecraft version (1.12 for example) use this option to set color
 ```yaml 
 Material_color: lime
 ```
+## Enchantments
+Set enchantments on the item.
 
+```yaml 
+Enchantments:
+  # the enchantment name (can be small or big letters).
+  silk_touch:
+  # level on the item
+  level: 1
+  # If it shall bypass level restriction (like for example silk touch only have level 1,
+  # but you can override that to any level you want).
+  level_restriction: false
+```
+## Portion
+Set portion on the item.
+
+```yaml 
+# Set color on the bottle.
+Rpg: 38,192,21
+# add some effects for the bottle
+Potion_effects:
+  # the effect name
+  FAST_DIGGING:
+    # time before the effect get removed.
+    duration: 5
+    # the strange of the potion (depending on the effect).
+    amplifier: 5
+# Hide the effect in the lore.
+Hide_item_flags:
+  - HIDE_POTION_EFFECTS
+```
