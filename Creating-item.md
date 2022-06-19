@@ -121,7 +121,6 @@ Hide_item_flags:
   - HIDE_POTION_EFFECTS
 ```
 
-```
 ## FireWork
 Set portion on the item.
 
