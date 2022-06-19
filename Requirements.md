@@ -35,6 +35,20 @@ Left_click_requirement:
     # only works with click requirement and open.
     deny_commands:
       "[ACTION] your command or message here"
+# This is all types of clicks corresponding to the requirement
+Click_commands:
+  - '[message] &6Anny button trigger this'
+Left_click_commands:
+  - '[message] &7Left click'
+Right_click_commands:
+  - '[message] &4Right click'
+Left_shift_click_commands:
+  - '[message] &4Left and shift click'
+Right_shift_click_commands:
+  - '[message] &4Right and shift click '
+# Is not working in newer minecraft versions (1.18+)
+Middle_click_commands:
+  - '[message] &7Middle click'
 
 ```
 
