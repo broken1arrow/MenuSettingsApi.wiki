@@ -107,6 +107,16 @@ If you use old minecraft version (1.12 for example) use this option to set color
 Material_color: lime
 ```
 
+## Rpg
+Set rpg colors on some items, like leather armor, potions, splash potions, tipped arrows and firework star (last one if you don´t set FireWork_effect).
+Support from 0-255.
+
+```yaml
+# Example like this
+# Rpg: "38,10,21"
+Rpg: #,#,#
+
+```
 ## Glow
 Set it the item shall glow (will hide enchantments). true and the item will glow, keep in main not all items support this. 
 
