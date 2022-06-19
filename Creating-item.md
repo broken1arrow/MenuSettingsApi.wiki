@@ -138,7 +138,7 @@ Enchantments:
   level_restriction: false
 ```
 
-### Priority
+## Priority
 Set priority on the button from 0 to 200000. Lower number have higher priority, default is it set to 1 (if you don´t set this value).
 
 ```yaml 
