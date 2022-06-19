@@ -70,6 +70,20 @@ Set amount of items in the menu from a placeholder or a number.
 Dynamic_amount: %placeholder%
 ```
 
+## Slot
+Set slots you want this item. 
+You can use this formats:
+| Slot | Description |
+|:---:  |:---: |
+| 5  | Item will be added in slot 5 |
+| 5-10  | Item will be added between slot 5 and 10 |
+| 5-10,25  | Item will be added between slot 5 and 10, also in slot 25 |
+| 5,8,9  | Item will be added in slot 5,8 and 9 (no other slots)|
+| 0-9,38-45  | Item will be added between slot 0 to 9 and 38 to 45|
+```yaml 
+Slot: 5
+```
+
 ## Data
 Set durability (depending on minecraft version) on the item placeholder like %player_item_in_hand_data% works or a number.
 Not recommended use on minecraft 1.13 or newer. On for example 1.12 can you set colors like lime (some has number 5) but should instead ether 
