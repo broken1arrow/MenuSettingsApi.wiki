@@ -34,7 +34,7 @@ Left_click_requirement:
     minimum_requirement: 1
     # only works with click requirement and open.
     deny_commands:
-      "[ACTION] your command or message here"
+      - "[ACTION] your command or message here"
 # This is all types of clicks corresponding to the requirement
 Click_commands:
   - '[message] &6Anny button trigger this'
