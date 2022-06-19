@@ -154,8 +154,6 @@ Set banner patterns.
 
 ```yaml
 Icon: white_banner
-# Set color on the bottle.
-Rpg: 38,192,21
 # add patterns.
 Banner_pattern:
   # sett how many banner pattern´s you want,
