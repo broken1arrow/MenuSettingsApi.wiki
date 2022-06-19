@@ -137,6 +137,14 @@ Enchantments:
   # but you can override that to any level you want).
   level_restriction: false
 ```
+
+### Priority
+Set priority on the button from 0 to 200000. Lower number have higher priority, default is it set to 1 (if you don´t set this value).
+
+```yaml 
+Priority: 1
+```
+
 ## Portion
 Set portion on the item. See here for [potion effects](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionEffectType.html)
 
@@ -288,13 +296,6 @@ Will redraw all buttons in the menu.
 
 ```yaml 
 Refresh_buttons: true
-```
-
-### Priority
-Set priority on the button from 0 to 200000. Lower number have higher priority.
-
-```yaml 
-Priority: 1
 ```
 
 ### Update button delay
