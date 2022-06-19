@@ -148,3 +148,20 @@ FireWork_effect:
 Hide_item_flags:
   - HIDE_POTION_EFFECTS
 ```
+
+## Banner
+Set banner patterns.
+
+```yaml
+Icon: white_banner
+# Set color on the bottle.
+Rpg: 38,192,21
+# add patterns.
+Banner_pattern:
+  # sett how many banner pattern´s you want,
+  # like this: pattern: color
+  CIRCLE_MIDDLE: RED
+# Hide the effect in the lore.
+Hide_item_flags:
+  - HIDE_POTION_EFFECTS
+```
