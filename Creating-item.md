@@ -287,6 +287,21 @@ Requirements on the item when view or clicking on it. Check
 # Click_requirement:
 # Middle_click_requirement:
 Left_click_requirement:
+  Requirement:
+    # you can set several requirements but every one
+    # need to be unique named.
+    require_name:
+      # check Requirements tab.
+  # stop on first requirement some return true.
+  stop_at_success: true
+  # number of requirement some need return true.
+  # only works if optional_requirement is set to true.
+  minimum_requirement: 1
+  # only works with click requirement and open.
+  deny_commands:
+    - "[ACTION] your command or message here" 
+
+
 ```
 
 ## This options below depending how you implement the Api. 
