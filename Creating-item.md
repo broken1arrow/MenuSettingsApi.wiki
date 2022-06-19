@@ -10,7 +10,6 @@ Menus:
     Menu_Items:
       # one menu item.
       Menu_Icon:
-        Glow: true
         Slot: 11
         Icon: SUNFLOWER
 ```
@@ -21,7 +20,6 @@ Menus:
  Menu_Items:
    # one menu item.
    Menu_Icon:
-   Glow: true
    Slot: 11
    Icon: SUNFLOWER
 ```
@@ -32,7 +30,6 @@ Menus:
 Menu_Items:
   # one menu item.
   Menu_Icon:
-  Glow: true
   Slot: 11
   Icon: SUNFLOWER
 ```
@@ -154,6 +151,20 @@ Set banner patterns.
 
 ```yaml
 Icon: white_banner
+# add patterns.
+Banner_pattern:
+  # sett how many banner pattern´s you want,
+  # like this: pattern: color
+  CIRCLE_MIDDLE: RED
+# Hide the effect in the lore.
+Hide_item_flags:
+  - HIDE_POTION_EFFECTS
+```
+## Banner on shield
+Set banner patterns.
+
+```yaml
+Icon: shield
 # add patterns.
 Banner_pattern:
   # sett how many banner pattern´s you want,
