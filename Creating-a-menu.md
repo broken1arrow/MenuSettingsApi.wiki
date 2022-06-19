@@ -1,9 +1,9 @@
-## example how you can create menu from the yml file.
-
+## Example how you can create menu in the yml file.
+ Creating a menu
 ```yaml
 Menus:
   ######################################################
-  # MainMenu.
+  # menu name.
   Main_Menu:
     Menu_Size: 36
     Menu_Title: "&1Main menu"
@@ -17,7 +17,7 @@ Menus:
       Requirement:
         Permission:
           type: has permission
-          input: "test"
+          input: "something.test"
         Money:
           type: has money
           amount: 50
@@ -25,21 +25,21 @@ Menus:
     Menu_Items:
       # one menu item.
       Menu_Icon:
-        Priority: 0
-        Update_Button: false
-        Button_delay: 2
         Glow: true
         Slot: 11
         Icon: SUNFLOWER
         View_requirement:
           Requirement:
-            Custom:
-              type: custom
-              output: "test"
+            Something:
+              type: has permission
+              permission: "something.test"
               success_commands:
                 - "command 1"
               deny_commands:
                 - "command 1"
+          # currently only work on click actions.
+          deny_commands:
+            - "command 1"
         Display_name: "&6Example item"
         Lore:
           - ""
