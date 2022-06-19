@@ -189,7 +189,7 @@ Hide_item_flags:
   - HIDE_POTION_EFFECTS
 ```
 
-##This option below depending how you implement the Api. 
+## This options below depending how you implement the Api. 
 
 ### Refresh buttons
 Will redraw all buttons in the menu.
