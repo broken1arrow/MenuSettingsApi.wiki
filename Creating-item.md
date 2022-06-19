@@ -43,15 +43,14 @@ Menu_Items:
 |uuid=   |players universally unique identifier insisted of player name. |
 | base64=  |is string like this eyJ0ZXh0dXJlcyI6eyJT |
 | url=  |look like something like this https://textures.minecraft.net/texture/99152905c6e29eaa93965b5d065b1e0ef5275a8c69c706fed6e1e54ea29e9df|
-| Player_Skull | use the player name to get the head of player, use this placeholder %player_name% for example|
+| Player_Skull= | use the player name to get the head of player, use this placeholder %player_name% for example|
 
 ```yaml 
-# the item type you can also use placeholders like %player_item_in_hand%.
-# also options to use heads. Also can you return
-# Item player has in hand or in armorslots.
-# you can also use this in the beginning. to get different heads.
-# As example how you use it: 
+# The material type you can use placeholders like %player_item_in_hand% or use heads (look on example above).
+# As an example of how you can get players head as icon: 
 # Icon: Player_Skull=%player_name%
+# For base64 head:
+# Icon: base64=eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2UwYTk1NzZmN2E1MTYxODBiZmI3MWY3YTUzZTc5ODkzMmIxNjM1NDhmODU5YmYzZjJkNmRiODQ3MjdkNzlkYiJ9fX0=
 Icon: STONE
 # You have this options too and don´t need add a Icon at all.  
 # If you want item from players main_hand or off-hand shall be displayed on this slot 
