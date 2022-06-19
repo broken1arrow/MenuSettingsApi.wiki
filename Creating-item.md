@@ -189,30 +189,30 @@ Hide_item_flags:
   - HIDE_POTION_EFFECTS
 ```
 
-This option below depending how you implement the Api. 
+##This option below depending how you implement the Api. 
 
-## Refresh buttons
+### Refresh buttons
 Will redraw all buttons in the menu.
 
 ```yaml 
 Refresh_buttons: true
 ```
 
-## Update Button
+### Update Button
 Will update this button in the menu (when player still have menu open).
 
 ```yaml 
 Update Button: true
 ```
 
-## Update button delay
+### Update button delay
 Time between every update of the button in seconds.
 
 ```yaml 
 Update_Button_delay: 5
 ```
 
-## Menu to open
+### Menu to open
 If this menu shall open other menu when item is pressed.
 
 ```yaml 
