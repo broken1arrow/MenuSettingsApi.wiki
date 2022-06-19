@@ -2,3 +2,11 @@ Welcome to the MenuSettingsApi wiki!
 
 ## Hex/RGB
 For 1.16 and newer you use `<#55F758>` for normal hex and `<#5e4fa2:#f79459>` for gradient. Planed to add [adventure](https://docs.adventure.kyori.net/minimessage/format.html) support (but that will only work for chat, because i also need keep spigot support (spigot use still string on items)).
+
+## Useful links 
+* [Vault](https://www.spigotmc.org/resources/vault.34315/)
+* [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)
+* [Enchantments](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/enchantments/Enchantment.html)
+* [Dye color](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/DyeColor.html)
+* [Banner pattern](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/banner/PatternType.html)
+* [Sound](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html)
