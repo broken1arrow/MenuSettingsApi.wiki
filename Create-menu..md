@@ -16,6 +16,8 @@ Menus:
     # Time when shall update the buttons.
     Update_buttons_delay: 5
     # menu key for all items in the menu (don´t change this name).
+    Open_requirement:
+      Requirement:
     Menu_Items:
       # button/item name, need to be unique.
       menu_button_1: 
@@ -40,7 +42,9 @@ Menus:
   # if it shall update buttons when menu open (my menu API have this suport).
   Update_Buttons: true
   # Time when shall update the buttons.
-  Update_buttons_delay: 5 
+  Update_buttons_delay: 5
+  Open_requirement:
+    Requirement: 
   Menu_Items:
     # button/item name, need to be unique. 
     menu_button_1: 
@@ -64,7 +68,9 @@ Menus:
   # if it shall update buttons when menu open (my menu API have this suport).
   Update_Buttons: true
   # Time when shall update the buttons.
-  Update_buttons_delay: 5 
+  Update_buttons_delay: 5
+  Open_requirement:
+    Requirement:  
 Menu_Items:
   # button/item name, need to be unique. 
   menu_button_1: 
