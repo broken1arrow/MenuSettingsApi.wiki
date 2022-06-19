@@ -1,11 +1,3 @@
-## Useful links 
-* [Vault](https://www.spigotmc.org/resources/vault.34315/)
-* [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)
-* [Enchantments](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/enchantments/Enchantment.html)
-* [Dye color](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/DyeColor.html)
-* [Banner pattern](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/banner/PatternType.html)
-* [Sound](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html)
-
 ## Actions
 It will also translate placeholders, from placeholderAPI (like player) and colors will be translated (for text messages).
 
