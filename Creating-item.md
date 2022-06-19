@@ -236,6 +236,40 @@ Hide_item_flags:
   - HIDE_POTION_EFFECTS
 ```
 
+## Commands
+Click actions on the item. Check [actions](https://github.com/broken1arrow/MenuSettingsApi/wiki/Configurations#actions) for what you can do.
+
+```yaml 
+# This is all types of clicks corresponding to the requirement
+Click_commands:
+  - '[message] &6Anny button trigger this'
+Left_click_commands:
+  - '[message] &7Left click'
+Right_click_commands:
+  - '[message] &4Right click'
+Left_shift_click_commands:
+  - '[message] &4Left and shift click'
+Right_shift_click_commands:
+  - '[message] &4Right and shift click '
+# Is not working in newer minecraft versions (1.18+)
+Middle_click_commands:
+  - '[message] &7Middle click'
+```
+
+## Requirements
+Requirements on the item when view or clicking on it. Check 
+[requirements here](https://github.com/broken1arrow/MenuSettingsApi/wiki/Requirements).
+
+```yaml 
+# View_requirement:
+# Right_click_requirement:
+# Shift_left_click_requirement:
+# Shift_right_click_requirement:
+# Click_requirement:
+# Middle_click_requirement:
+Left_click_requirement:
+```
+
 ## This options below depending how you implement the Api. 
 
 ### Refresh buttons
