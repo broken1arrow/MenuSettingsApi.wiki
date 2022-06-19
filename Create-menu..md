@@ -68,9 +68,9 @@ Menus:
 Menu_Items:
   # button/item name, need to be unique. 
   menu_button_1: 
-  # the item type you can also use placeholders.
-  Icon: STONE
-  Slot: 1   
+    # the item type you can also use placeholders.
+    Icon: STONE
+    Slot: 1   
 ```
 ## Menu Size
 Size of the inventory.
