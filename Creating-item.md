@@ -104,7 +104,8 @@ Enchantments:
 ## Portion
 Set portion on the item.
 
-```yaml 
+```yaml
+Icon: potion
 # Set color on the bottle.
 Rpg: 38,192,21
 # add some effects for the bottle
@@ -115,6 +116,35 @@ Potion_effects:
     duration: 5
     # the strange of the potion (depending on the effect).
     amplifier: 5
+# Hide the effect in the lore.
+Hide_item_flags:
+  - HIDE_POTION_EFFECTS
+```
+
+```
+## FireWork
+Set portion on the item.
+
+```yaml
+Icon: firework_star 
+# Set color if you only want simple item.
+Rpg: 38,192,21
+# if you want to set more advance fire work effect.
+FireWork_effect:
+  #List of colors you want to set on item, use this format #,#,#. Is in this order red;green,blue.
+  Colors:
+    - "38,10,21"
+    - "150,58,0"
+  #List of fade colors on this item.
+  Fade_colors:
+    - "38,10,21"
+    - "150,58,0"
+  # type of effect like BALL or CREEPER.
+  Type: ball
+  # if the item shall have flicker or not.
+  Flicker: false
+  # if the item shall have trail or not.
+  Trail: true
 # Hide the effect in the lore.
 Hide_item_flags:
   - HIDE_POTION_EFFECTS
