@@ -41,6 +41,7 @@ Menu_Items:
 | url=  |look like something like this https://textures.minecraft.net/texture/99152905c6e29eaa93965b5d065b1e0ef5275a8c69c706fed6e1e54ea29e9df|
 | Player_Skull= | use the player name to get the head of player, use this placeholder %player_name% for example|
 
+List of [materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html).
 ```yaml 
 # The material type you can use placeholders like %player_item_in_hand% or use heads (look on example above).
 # As an example of how you can get players head as icon: 
@@ -86,7 +87,7 @@ Slot: 5
 ## Data
 Set durability (depending on minecraft version) on the item placeholder like %player_item_in_hand_data% works or a number.
 Not recommended use on minecraft 1.13 or newer. On for example 1.12 can you set colors like lime (some has number 5) but should instead ether 
-`lime_stained_glass` as [icon](https://github.com/broken1arrow/MenuSettingsApi/wiki/Creating-item#set-material-on-item) and it will do this conversion auto or [Material_color](https://github.com/broken1arrow/MenuSettingsApi/wiki/Creating-item#Material_color).
+`lime_stained_glass` as [icon](https://github.com/broken1arrow/MenuSettingsApi/wiki/Creating-item#set-material-on-item) and it will do this conversion auto or use [Material_color](https://github.com/broken1arrow/MenuSettingsApi/wiki/Creating-item#Material_color) to set the color on the item.
 
 ```yaml 
 Data: 1
