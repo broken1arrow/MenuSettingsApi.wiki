@@ -99,6 +99,24 @@ Type of inventory. If not set it will be chest. Look here for all [types](https:
 ```yaml
 Menu_Type: chest
 ```
+## Open requirement
+Requirement player need to open menu. check [requirements here](https://github.com/broken1arrow/MenuSettingsApi/wiki/Requirements). 
+```yaml
+Open_requirement:
+  Requirement:
+    # you can set several requirements but every one
+    # need to be unique named.
+    require_name:
+      # check Requirements tab.
+  # stop on first requirement some return true.
+  stop_at_success: true
+  # number of requirement some need return true.
+  # only works if optional_requirement is set to true.
+  minimum_requirement: 1
+  # only works with click requirement and open.
+  deny_commands:
+    - "[ACTION] your command or message here" 
+```
 
 ## Depend on implementation of this api
 
