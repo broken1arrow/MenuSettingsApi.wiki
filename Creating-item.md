@@ -76,11 +76,16 @@ Dynamic_amount: %placeholder%
 ## Data
 Set durability (depending on minecraft version) on the item placeholder like %player_item_in_hand_data% works or a number.
 Not recommended use on minecraft 1.13 or newer. On for example 1.12 can you set colors like lime (some has number 5) but should instead ether 
-`lime_stained_glass` as [icon](https://github.com/broken1arrow/MenuSettingsApi/wiki/Creating-item#set-material-on-item) and it will do this conversion auto.
+`lime_stained_glass` as [icon](https://github.com/broken1arrow/MenuSettingsApi/wiki/Creating-item#set-material-on-item) and it will do this conversion auto or [Material_color](https://github.com/broken1arrow/MenuSettingsApi/wiki/Creating-item#Material_color).
 
 ```yaml 
 Data: 1
 ```
 
+## Material_color
+If you use old minecraft version (1.12 for example) use this option to set color on a item (if you use stained_glass as icon).
 
+```yaml 
+Material_color: lime
+```
 
