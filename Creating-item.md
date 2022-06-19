@@ -49,3 +49,19 @@ Menu_Items:
        - ""
        - "&4Example lore"
 ```
+## material on the item.
+
+```yaml
+Menus:
+# menu key for all items in the menu (don´t change this name).
+Menu_Items:
+ # one menu item as example.
+   Menu_Icon:
+     Glow: true
+     Slot: 11
+     Icon: SUNFLOWER
+     Display_name: "&6Example item"
+     Lore:
+       - ""
+       - "&4Example lore"
+```
