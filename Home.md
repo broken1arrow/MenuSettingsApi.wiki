@@ -6,6 +6,7 @@ For 1.16 and newer you use `<#55F758>` for normal hex and `<#5e4fa2:#f79459>` fo
 ## Useful links 
 * [Vault](https://www.spigotmc.org/resources/vault.34315/)
 * [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)
+* [Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)
 * [Enchantments](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/enchantments/Enchantment.html)
 * [Dye color](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/DyeColor.html)
 * [Banner pattern](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/banner/PatternType.html)
