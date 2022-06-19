@@ -3,12 +3,11 @@
 This setup if you use 1 file for all menus (same work also if you set up 1 menu for every file). 
 ```yaml
 Menus:
-  ######################################################
-  # menu name. 
+  # menu name, need to be unique. 
   Main_Menu:
     # menu key for all items in the menu (don´t change this name).
     Menu_Items:
-      # one menu item.
+      # one menu item, need to be unique name on every button.
       Menu_Icon:
         Slot: 11
         Icon: SUNFLOWER
@@ -18,7 +17,7 @@ Or use this setup if you only have 1 menu (for example if you have 1 menu for ev
 Menus:
  # menu key for all items in the menu (don´t change this name).
  Menu_Items:
-   # one menu item.
+   # one menu item, need to be unique name on every button.
    Menu_Icon:
    Slot: 11
    Icon: SUNFLOWER
@@ -28,7 +27,7 @@ You also have this option.
 Menus:
 # menu key for all items in the menu (don´t change this name).
 Menu_Items:
-  # one menu item.
+  # one menu item, need to be unique name on every button.
   Menu_Icon:
   Slot: 11
   Icon: SUNFLOWER
@@ -93,12 +92,27 @@ Not recommended use on minecraft 1.13 or newer. On for example 1.12 can you set 
 Data: 1
 ```
 
+## Modeldata
+Set modeldata on the item (is not same as [Data](https://github.com/broken1arrow/MenuSettingsApi/wiki/Creating-item#Data)), support only numbers (to use this you need minecraft 1.14+ or newer). 
+
+```yaml 
+Modeldata: 5
+```
+
 ## Material_color
 If you use old minecraft version (1.12 for example) use this option to set color on a item (if you use stained_glass as icon).
 
 ```yaml 
 Material_color: lime
 ```
+
+## Glow
+Set it the item shall glow (will hide enchantments). true and the item will glow, keep in main not all items support this. 
+
+```yaml 
+Glow: true
+```
+
 ## Enchantments
 Set enchantments on the item.
 
@@ -189,6 +203,29 @@ Hide_item_flags:
   - HIDE_POTION_EFFECTS
 ```
 
+## Unbreakable
+Set this to true for item shall be unbreakable
+
+```yaml 
+Unbreakable: true
+```
+
+## Unbreakable
+Set this to true for item shall be unbreakable
+
+```yaml 
+Unbreakable: true
+```
+
+## Hide_item_flags
+Hide some data from lore. Support array of flags you want to set.
+
+```yaml 
+Hide_item_flags:
+  - HIDE_ENCHANTS
+  - HIDE_POTION_EFFECTS
+```
+
 ## This options below depending how you implement the Api. 
 
 ### Refresh buttons
@@ -198,11 +235,11 @@ Will redraw all buttons in the menu.
 Refresh_buttons: true
 ```
 
-### Update Button
-Will update this button in the menu (when player still have menu open).
+### Priority
+Set priority on the button from 0 to 200000. Lower number have higher priority.
 
 ```yaml 
-Update Button: true
+Priority: 1
 ```
 
 ### Update button delay
