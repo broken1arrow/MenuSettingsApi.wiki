@@ -127,7 +127,7 @@ Enchantments:
   level_restriction: false
 ```
 ## Portion
-Set portion on the item.
+Set portion on the item. See here for [potion effects](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionEffectType.html)
 
 ```yaml
 Icon: potion
@@ -175,7 +175,7 @@ Hide_item_flags:
 ```
 
 ## Banner
-Set banner patterns.
+Set banner patterns. See here for [patterns](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/banner/PatternType.html).
 
 ```yaml
 Icon: white_banner
