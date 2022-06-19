@@ -210,11 +210,21 @@ Set this to true for item shall be unbreakable
 Unbreakable: true
 ```
 
-## Unbreakable
-Set this to true for item shall be unbreakable
+## Lore
+Set lore on this item, if you want to use [hex](https://github.com/broken1arrow/MenuSettingsApi/wiki#hexrgb) click on the link.
 
 ```yaml 
-Unbreakable: true
+Lore:
+  - "first line"
+  - "second line"
+```
+
+
+## Display name
+Set Display name on this item, if you want to use [hex](https://github.com/broken1arrow/MenuSettingsApi/wiki#hexrgb) click on the link.
+
+```yaml 
+Display_name: "Display name"
 ```
 
 ## Hide_item_flags
