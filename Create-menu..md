@@ -82,7 +82,7 @@ Menu_Items:
 Size of the inventory.
 
 ```yaml
-Menu_Size: chest
+Menu_Size: 54
 ```
 
 ## Menu Title
