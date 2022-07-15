@@ -45,7 +45,7 @@ private MenuCache menuYaml;
 
 	public testMenu(GetMenuButtonsData menuDatahelp) {
 		this.menuDatahelp = menuDatahelp;
-		menuData = menuDatahelp.getMenucache();
+		menuData = menuDatahelp.getMenuSettings();
 		setMenuSize(menuData.getMenuSize());
 		setTitle(menuData.getMenuTitle());
 		if (menuData.getSound() != null)
