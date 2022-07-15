@@ -48,8 +48,7 @@ private MenuCache menuYaml;
 		menuData = menuDatahelp.getMenuSettings();
 		setMenuSize(menuData.getMenuSize());
 		setTitle(menuData.getMenuTitle());
-		if (menuData.getSound() != null)
-			setMenuOpenSound(Sound.valueOf(menuData.getSound()));
+		setMenuOpenSound(menuData.getSound() != null ? Sound.valueOf(menuData.getSound()) : null);
 		setUpdateButtons(menuData.isUpdateButtons());
 		setUpdateTime(menuData.getGlobalDelay());
 	}
