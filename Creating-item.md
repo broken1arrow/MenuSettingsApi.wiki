@@ -307,10 +307,17 @@ Left_click_requirement:
 ## This options below depending how you implement the Api. 
 
 ### Refresh buttons
-Will redraw all buttons in the menu.
+Use this to refresh all buttons in the menu.
 
 ```yaml 
 Refresh_buttons: true
+```
+
+### Refresh clicked button
+Use this to refresh clicked button in the menu.
+
+```yaml 
+Refresh_clicked_button: true
 ```
 
 ### Update button delay
