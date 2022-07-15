@@ -93,7 +93,7 @@ private MenuCache menuYaml;
 					if (buttonData.isRefreshAllButtons())
 						updateButtons();
 					if (buttonData.isRefreshClickedButton())
-						testCache.this.updateButton(this);
+						testMenu.this.updateButton(this);
 				}
 			}
 
