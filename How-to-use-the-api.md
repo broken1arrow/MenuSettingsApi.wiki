@@ -89,9 +89,12 @@ private MenuCache menuYaml;
 			@Override
 			public void onClickInsideMenu(Player player, Inventory inventory, ClickType clickType, ItemStack itemStack, Object o) {
 
-				if (menuDatahelp.checkClickRequirements(buttonData, clickType))
+				if (menuDatahelp.checkClickRequirements(buttonData, clickType)) {
 					if (buttonData.isRefreshAllButtons())
 						updateButtons();
+					if (buttonData.isRefreshClickedButton())
+						testCache.this.updateButton(this);
+				}
 			}
 
 			@Override
