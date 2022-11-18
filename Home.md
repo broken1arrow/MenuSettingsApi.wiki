@@ -17,7 +17,7 @@ This is temporary. Will try fix better way to import the api.
 	    <groupId>com.github.broken1arrow</groupId>
 	    <artifactId>MenuSettingsApi</artifactId>
 	    <version>Type version</version>
-            <scope>compile</scope>
+            <scope>provided</scope>
 	</dependency>
 ```
 ## Import with Gradle
