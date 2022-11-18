@@ -1,7 +1,8 @@
 # You need add this part in your plugin. 
 
 ### For javascript support.
-Use latest version of this plugin https://github.com/broken1arrow/NashornPlusAPI/releases
+This is not needed any more, it will load needed libs auto.
+Use latest version of this plugin https://github.com/broken1arrow/NashornPlusAPI/releases 
 
 ### How you register and use it.
 You register it and provide your main menu instance.
@@ -10,16 +11,18 @@ You register it and provide your main menu instance.
   
 private MenuCache menuYaml;
 
-		@Override
-		public void onEnable() {
-			// this = your main class.
-      // if you only want make one menu file set this to true, in other case put 
-      // in the foldername and it will find all yml inside the folder (it will use the filenames as keys).
-		RegisterMenuAddon registerMenuAddon = new RegisterMenuAddon(this, "your file name or foldername here", true);
-		menuYaml = registerMenuAddon.getMenuCache();
-		menuYaml.reload();
+	@Override
+	public void onEnable() {
+		// this = your main class.
+		// if you only want make one menu file set this to true, in other case put 
+		// in the foldername and it will find all yml inside the folder (it will use the filenames as keys).
+		if (Bukkit.getServer().getPluginManager().getPlugin("MenuSettingsApi") != null) {
+			MenuDataRegister register = MenuSettingsAddon.getPLUGIN().registerPlugin(this, "your file name or foldername here", true);
+			menuYaml = register.getMenuCache();
+			menuYaml.reload();
 		}
-
+	}
+           
 		@Override
 		public void onDisable() {
 			// own code here
