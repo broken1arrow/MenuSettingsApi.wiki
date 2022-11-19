@@ -20,6 +20,13 @@ It will also translate placeholders, from placeholderAPI (like player) and color
 |`[giveexp] amount`| give exp to player, use L in the end for level |
 |`[placeholder] %placeholder%` | translate a placeholder (will not give any message in console or chat)|
 |`[close]`| will close open menu|
+|`[mini_message]`| send a message to player through adventure|
+|`[mini_broadcast]`| send a message to all players through adventure|
+|`[mini_broadcast]`| send a message to all players through adventure|
+|`[mini_bossbar]`| send a bossbar message to player through adventure|
+|`[mini_actionbar]`| send a actionbar message to player through adventure|
+|`[mini_title]`| send a title message to player through adventure|
+
 
 ## Delay and chance on commands.
 executed 
