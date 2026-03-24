@@ -256,7 +256,7 @@ Hide_item_flags:
 ```
 
 ## Commands
-Click actions on the item. Check [actions](https://github.com/broken1arrow/MenuSettingsApi/wiki/Configurations#actions) for what you can do.
+Click actions on the item. Check [actions](https://github.com/broken1arrow/MenuSettingsApi/wiki/Click-Configurations#actions) for what you can do.
 
 ```yaml 
 # This is all types of clicks corresponding to the requirement
