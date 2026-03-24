@@ -26,8 +26,8 @@ It will also translate placeholders, from placeholderAPI (like player) and color
 |`[mini_bossbar]`| send a bossbar message to player through adventure|
 |`[mini_actionbar]`| send a actionbar message to player through adventure|
 |`[mini_title]`| send a title message to player through adventure|
-|`[giveskull]`| give just a skull to player that clicked [see here for formatting](https://github.com/broken1arrow/MenuSettingsApi/wiki/Creating-item#set-material-on-item)|
-|`[giveitem]`| give a item trough a placeholder that using {} tags|
+|`[giveskull] url=http//url`| give just a skull to player that clicked [see here for formatting](https://github.com/broken1arrow/MenuSettingsApi/wiki/Creating-item#set-material-on-item)|
+|`[giveitem] {health_potion}`| give a item trough a placeholder that using {} tags|
 
 ## Delay and chance on commands.
 executed 
