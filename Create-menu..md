@@ -9,12 +9,13 @@ Menus:
     Menu_Title: "&1Main menu"
     # slots you want to use to add fill items inside (used intern in the plugin).
     FillSpace: 9-35
-    # max amount of item on the page (if you not fill all slots and wants more pages).
-    Max_Amount_Of_Items: 13
+    #This three options below depends on how the plugin implement this options.
+    #If i shall update all buttons when one is clicked.
+    Refresh_all_buttons: false
     # if it shall update buttons when menu open (my menu API have this suport).
     Update_Buttons: true
-    # Time when shall update the buttons.
-    Update_buttons_delay: 5
+    #time format depends on the plugin
+    Update_all_buttons_delay: -1
     # menu key for all items in the menu (don´t change this name).
     Open_requirement:
       Requirement:
@@ -37,10 +38,9 @@ Menus:
   Menu_Title: "&1Main menu"
   # slots you want to use to add items inside (used intern in the plugin).
   FillSpace: 9-35
-  # max amount of item on the page (if you not fill all slots and wants more pages).
-  Max_Amount_Of_Items: 13
-  # if it shall update buttons when menu open (my menu API have this suport).
-  Update_Buttons: true
+  #This two options below depends on how the plugin implement this options.
+  #If i shall update all buttons when one is clicked.
+  Refresh_all_buttons: false
   # Time when shall update the buttons.
   Update_buttons_delay: 5
   Open_requirement:
@@ -63,12 +63,11 @@ Menus:
   Menu_Title: "&1Main menu"
   # slots you want to use to add items inside (used intern in the plugin).
   FillSpace: 9-35
-  # max amount of item on the page (if you not fill all slots and wants more pages).
-  Max_Amount_Of_Items: 13
-  # if it shall update buttons when menu open (my menu API have this suport).
-  Update_Buttons: true
-  # Time when shall update the buttons.
-  Update_buttons_delay: 5
+  #This two options below depends on how the plugin implement this options.
+  #If i shall update all buttons when one is clicked.
+  Refresh_all_buttons: false
+  #time format depends on the plugin 
+  Update_all_buttons_delay: -1
   Open_requirement:
     Requirement:  
 Menu_Items:
