@@ -19,6 +19,7 @@ It will also translate placeholders, from placeholderAPI (like player) and color
 |`[takeexp] amount`| take exp from player, use L in the end for level |
 |`[giveexp] amount`| give exp to player, use L in the end for level |
 |`[placeholder] %placeholder%` | translate a placeholder (will not give any message in console or chat)|
+|`[open] menuname`| will open menu, have fallback if plugin forget add own option|
 |`[close]`| will close open menu|
 |`[mini_message]`| send a message to player through adventure|
 |`[mini_broadcast]`| send a message to all players through adventure|
