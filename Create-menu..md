@@ -142,5 +142,5 @@ Update_Buttons: true
 Time between every update in seconds.
 
 ```yaml
-Update_buttons_delay: 5
+Update_all_buttons_delay: 5
 ```
