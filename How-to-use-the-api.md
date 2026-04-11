@@ -99,8 +99,7 @@ public class OpenMenuCommand implements CommandExecutor, TabCompleter {
   
   ## How you use it with my menu api
   Link to my api https://github.com/broken1arrow/Utility-Library but should also work with your own menu API too.
-  you create new instance of GetMenuButtonsData() class and get data from there.
-  
+  You start by create new instance of MenuSession() class and get all logic and data you need trough that class to create the menu.
   ```java
 public class MenuGeneral extends MenuHolder {
 
