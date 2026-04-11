@@ -80,7 +80,7 @@ public class OpenMenuCommand implements CommandExecutor, TabCompleter {
 
         MenuSession menuButtonsData = new MenuSession(deluxeMenu, args[0], player);
         
-        menuButtonsData.checkOpenRequirements("", resultHandler -> resultHandler
+        menuButtonsData.checkOpenRequirements("your-bypass-permission", resultHandler -> resultHandler
             .onSuccess(() ->  new MenuGeneral(menuButtonsData).menuOpen(player))
             .onFailure(() -> System.out.println("Failed open menu"))
         );
