@@ -1,8 +1,8 @@
 # You need add this part in your plugin. 
 
 ### For javascript support.
-This is not needed any more, it will load needed libs auto.
-Use latest version of this plugin https://github.com/broken1arrow/NashornPlusAPI/releases 
+This is not needed any more, it will load needed libraries automatically.
+You have however this plugin https://github.com/broken1arrow/NashornPlusAPI/releases 
 
 ### How you register and use it.
 You register it and provide your main menu instance.
