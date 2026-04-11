@@ -65,7 +65,7 @@ public class OpenMenuCommand implements CommandExecutor, TabCompleter {
 
     @Override
     public boolean onCommand(@Nonnull CommandSender sender, @Nonnull Command command, @Nonnull String label, @Nonnull String[] args) {
-        // Kontrollera att det är en spelare som kör kommandot
+        // Ensure the sender is a player
         if (!(sender instanceof Player)) {
             sender.sendMessage("Only players can run this command.");
             return true;
