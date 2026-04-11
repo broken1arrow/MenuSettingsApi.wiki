@@ -7,15 +7,15 @@ Menus:
     Menu_Size: 36
     # menu title
     Menu_Title: "&1Main menu"
-    # slots you want to use to add fill items inside (used intern in the plugin).
+    # slots you want to use to add fill items inside, the usage pattern depending on the plugin usage.
     FillSpace: 9-35
     #This three options below depends on how the plugin implement this options.
     #If i shall update all buttons when one is clicked.
     Refresh_all_buttons: false
-    # if it shall update buttons when menu open (my menu API have this suport).
-    Update_Buttons: true
+    # if it shall update buttons when menu open (my menu API have this support).
+    Shall_update_on_interval: true
     #time format depends on the plugin
-    Update_all_buttons_delay: -1
+    Update_all_buttons_interval: -1
     # menu key for all items in the menu (don´t change this name).
     Open_requirement:
       Requirement:
@@ -42,7 +42,7 @@ Menus:
   #If i shall update all buttons when one is clicked.
   Refresh_all_buttons: false
   # Time when shall update the buttons.
-  Update_buttons_delay: 5
+  Update_all_buttons_interval: 5
   Open_requirement:
     Requirement: 
   Menu_Items:
@@ -67,7 +67,7 @@ Menus:
   #If i shall update all buttons when one is clicked.
   Refresh_all_buttons: false
   #time format depends on the plugin 
-  Update_all_buttons_delay: -1
+  Update_all_buttons_interval: -1
   Open_requirement:
     Requirement:  
 Menu_Items:
@@ -132,15 +132,19 @@ Depending if this will be used or not. you can use it for tell buttons some shal
 FillSpace: 9-35
 ```
 
-### Update buttons
-If you want all buttons be updated when menu is open.
+### Update button
+If you want a button be updated on interval while menu is open.
 
 ```yaml
-Update_Buttons: true
+Update_interval: 5
+#Optional depending how the plugin implement the on and off function.
+#Update_on_interval: true
 ```
-### Update buttons delay
-Time between every update in seconds.
+### Global for all buttons intervals
+Time between every update in seconds set for all buttons.
 
 ```yaml
-Update_all_buttons_delay: 5
+Update_all_buttons_interval: 5
+#Optional depending how the plugin implement the on and off function.
+#Shall_update_on_interval:true
 ```
