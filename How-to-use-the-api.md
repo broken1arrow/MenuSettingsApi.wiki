@@ -1,11 +1,11 @@
-# You need add this part in your plugin. 
+# Getting Started
+To use this system in your plugin, you need to register your plugin and provide your main menu instance.
+> Note:
+> JavaScript support no longer requires manual setup. Required libraries are now loaded automatically.
+> If you still need extended JavaScript functionality, you can use: https://github.com/broken1arrow/NashornPlusAPI/releases 
 
-### For javascript support.
-This is not needed any more, it will load needed libraries automatically.
-You have however this plugin https://github.com/broken1arrow/NashornPlusAPI/releases 
-
-### How you register and use it.
-You register it and provide your main menu instance.
+### Registering Your Plugin
+Register your plugin using the API and configure how menus should behave:
 ```java
 
 public class DeluxeMenu extends JavaPlugin {
@@ -55,9 +55,8 @@ public class DeluxeMenu extends JavaPlugin {
     }
  }
   ```
-  ## How you open a menu
-  This example using my menu library to open the menu and load the settings and buttons.  
-  Link to my api https://github.com/broken1arrow/Utility-Library but should also work with your own menu API too.
+  ## Opening a Menu
+This example demonstrates how to open a menu using a command. It loads menu settings and buttons dynamically.
  
   
   ```java
@@ -97,9 +96,11 @@ public class OpenMenuCommand implements CommandExecutor, TabCompleter {
 }
  ```
   
-  ## How you use it with my menu api
-  Link to my api https://github.com/broken1arrow/Utility-Library but should also work with your own menu API too.
-  You start by create new instance of MenuSession() class and get all logic and data you need trough that class to create the menu.
+  ## Using It With the Menu API
+You can use this system together with the menu API (or your own implementation).
+Start by creating a MenuSession instance, which provides all necessary data and logic to build your menu.
+Library used in the example do you find here  https://github.com/broken1arrow/Utility-Library,it is a menu module that is used below.
+ 
   ```java
 public class MenuGeneral extends MenuHolder {
 
