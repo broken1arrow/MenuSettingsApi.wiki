@@ -81,7 +81,7 @@ public class OpenMenuCommand implements CommandExecutor, TabCompleter {
         
         menuButtonsData.checkOpenRequirements("your-bypass-permission", resultHandler -> resultHandler
             .onSuccess(() ->  new MenuGeneral(menuButtonsData).menuOpen(player))
-            .onFailure(() -> System.out.println("Failed open menu"))
+            .onFailure(() -> System.out.println("Failed to open menu"))
         );
         return true;
     }
@@ -97,9 +97,9 @@ public class OpenMenuCommand implements CommandExecutor, TabCompleter {
  ```
   
   ## Using It With the Menu API
-You can use this system together with the menu API (or your own implementation).
+You can use this system together with the Menu API (or your own implementation).
 Start by creating a MenuSession instance, which provides all necessary data and logic to build your menu.
-Library used in the example do you find here  https://github.com/broken1arrow/Utility-Library,it is a menu module that is used below.
+The library used in this example can be found here: https://github.com/broken1arrow/Utility-Library, It includes a menu module that is used in the example below.
  
   ```java
 public class MenuGeneral extends MenuHolder {
