@@ -98,7 +98,7 @@ public class OpenMenuCommand implements CommandExecutor, TabCompleter {
   
   ## Using It With the Menu API
 You can use this system together with the Menu API (or your own implementation).
-Start by creating a MenuSession instance, which provides all necessary data and logic to build your menu.
+Start by creating a `MenuSession` instance, which provides all necessary data and logic to build your menu.
 The library used in this example can be found here: https://github.com/broken1arrow/Utility-Library, It includes a menu module that is used in the example below.
  
   ```java
